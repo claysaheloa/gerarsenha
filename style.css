@@ -21,6 +21,10 @@ body{
 
 .titulo-principal{
     font-family: var(--roboto-mono);
+    img{
+width: 100px;
+height: 70px;
+    }
     font-size: 32px;
 }
 
